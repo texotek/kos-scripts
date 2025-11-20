@@ -2,6 +2,11 @@
 
 clearScreen.
 
+function main {
+	print ship:parts[0].
+	print ship:obt:body:altitude:typename.
+}
+
 declare function deg_to_rad {
     declare parameter deg.
 
@@ -24,5 +29,4 @@ declare function ListScienceModules {
 	return scienceModules.
 }
 
-print ship:parts[0].
-print ship:obt:body:altitude:typename.
+main.
